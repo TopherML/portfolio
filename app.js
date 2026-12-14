@@ -81,6 +81,18 @@
     gc.src = "https://gc.zgo.at/count.js";
     gc.dataset.goatcounter = `https://${S.goatcounterCode}.goatcounter.com/count`;
     document.body.appendChild(gc);
+
+    // Public total-visits counter in the footer (needs "Allow adding visitor
+    // counts on your website" ticked in GoatCounter settings).
+    fetch(`https://${S.goatcounterCode}.goatcounter.com/counter/TOTAL.json`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (!d || d.count == null) return;
+        const el = $("visits");
+        el.textContent = ` · ${d.count} visits`;
+        el.hidden = false;
+      })
+      .catch(() => {});
   }
 
   // Contact
