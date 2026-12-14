@@ -14,7 +14,7 @@
     .map((b) => {
       const status = (b.status || "Idea").toLowerCase();
       const link =
-        `<div class="card-links"><a class="card-link" href="${esc(b.slug)}/">Follow progress →</a>` +
+        `<div class="card-links"><a class="card-link" href="${esc(b.slug)}/">Follow along →</a>` +
         (b.url ? `<a class="card-link" href="${esc(b.url)}" target="_blank" rel="noopener">Visit site ↗</a>` : "") +
         `</div>`;
       const tags = (b.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join("");

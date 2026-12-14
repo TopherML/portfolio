@@ -1,4 +1,4 @@
-// Renders a business progress page: header from content.js, log from ./updates.md
+// Renders a business teaser page: header from content.js, log from ./updates.md
 (function () {
   const S = window.SITE;
   const esc = window.esc;
@@ -30,8 +30,8 @@
   const siteBtn = b.url ? `<a class="btn" href="${esc(b.url)}" target="_blank" rel="noopener">Visit site ↗</a>` : "";
   $("b-cta").innerHTML = waitBtn + siteBtn;
   $("w-text").textContent = b.waitlistUrl
-    ? "Get early pricing and a short monthly update as this gets built. No spam, unsubscribe any time."
-    : "The waitlist opens soon. Check back here for new updates.";
+    ? "Be first to hear when it launches, with early access for people on the list. No spam, unsubscribe any time."
+    : "The waitlist opens soon. Check back here for milestones.";
   $("w-cta").innerHTML = waitBtn || `<a class="btn" href="../">See my other businesses</a>`;
 
   // ---- Tiny Markdown renderer (headings, paragraphs, lists, images, links, bold, italic) ----
@@ -72,7 +72,7 @@
       md = md.replace(/<!--[\s\S]*?-->/g, ""); // instructions in comments are ignored
       const chunks = md.split(/^## /m).slice(1);
       if (!chunks.length) {
-        $("entries").innerHTML = `<p class="muted">No updates yet. The first one is on its way.</p>`;
+        $("entries").innerHTML = `<p class="muted">Milestones will be posted here as the project moves forward.</p>`;
         return;
       }
       $("entries").innerHTML = chunks

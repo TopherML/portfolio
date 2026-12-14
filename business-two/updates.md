@@ -1,13 +1,11 @@
 <!--
-  PROGRESS LOG. Add the newest update at the TOP, right under this note.
+  MILESTONES. This file is PUBLIC, and so is its edit history. Share progress,
+  never the design: no CAD, renders, photos of the prototype, specs, materials,
+  methods or anything a patent would cover.
 
-  Each update starts with a line like:   ## 2026-12-21 · Short title
-  then a few short paragraphs. Leave a blank line between paragraphs.
+  Good:  ## 2027-01-10 · First working prototype
+         The first prototype is running in testing. Next: a month of trials.
+  Avoid: anything that says HOW it works or what it looks like.
 
-  Pictures (CAD renders, photos): put the file in this folder's images/ folder,
-  then write:   ![Caption shown under the picture](images/your-file.jpg)
-
-  Links: [text](https://example.com)   Bold: **text**   Lists: start lines with "- "
-  Delete the [TODO] example below once you post your first real update.
+  Add the newest milestone at the TOP, right under this note.
 -->
-

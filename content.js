@@ -9,9 +9,9 @@ window.SITE = {
   githubUser: "TopherML",
   headline: "I build AI-driven businesses, and share the templates I use to build them.",
   intro:
-    "[TODO: two sentences about you and your mission.] I'm running five businesses at once, " +
-    "each built on the same reusable playbook. The templates behind them are open source, " +
-    "so you can start your own with the same foundation.",
+    "[TODO: two sentences about you and your mission.] I'm building five businesses at once " +
+    "on the same reusable playbook, and I share that playbook as open-source templates " +
+    "so you can start your own on the same foundation.",
   email: "",                           // [TODO] e.g. hello@yourdomain.com (leave empty to hide)
   newsletterUrl: "",                   // [TODO] optional signup link (Beehiiv, Kit, Mailchimp...)
   // Visitor stats: free GoatCounter account at https://www.goatcounter.com/signup
@@ -23,10 +23,15 @@ window.SITE = {
     // { label: "X", url: "https://x.com/..." },
   ],
 
-  // Each business gets its own progress page at yourdomain.com/<slug>/
+  // CONFIDENTIALITY: this repo is PUBLIC, including its full edit history. Write
+  // teasers only: the problem, the vision, the stage. Never put designs, specs,
+  // renders, materials, methods, suppliers or pricing models here before the
+  // prototype and patent filings are done. Once pushed, assume it's public forever.
+  //
+  // Each business gets its own teaser page at yourdomain.com/<slug>/
   //   slug:        the folder name of its page (lowercase, dashes). Keep it once shared.
   //   status:      "Idea" | "Building" | "Launched"
-  //   about:       a short paragraph shown at the top of its progress page
+  //   about:       the problem and the vision in plain words (no "how")
   //   url:         its own website, if it ever gets one (leave "" until then)
   //   waitlistUrl: link to a signup form (Tally, Google Forms...). "" hides the button.
   // To add a sixth business: copy a block below, then copy the business-five folder
@@ -37,7 +42,7 @@ window.SITE = {
       name: "[TODO] Hydroponics",
       pitch: "Hydroponic growing systems that make fresh food easy to grow anywhere.",
       status: "Building",
-      about: "[TODO] A few sentences on the problem, who it's for, and where things stand.",
+      about: "[TODO] The problem you're solving and who it's for. Say what, never how.",
       url: "",
       waitlistUrl: "",                 // [TODO]
       tags: ["Hardware", "AgTech"],
@@ -47,7 +52,7 @@ window.SITE = {
       name: "[TODO] Business two",
       pitch: "[TODO] One line on what it does and who it's for.",
       status: "Idea",
-      about: "[TODO] A few sentences on the problem, who it's for, and where things stand.",
+      about: "[TODO] The problem you're solving and who it's for. Say what, never how.",
       url: "",
       waitlistUrl: "",                 // [TODO]
       tags: [],
@@ -57,7 +62,7 @@ window.SITE = {
       name: "[TODO] Business three",
       pitch: "[TODO] One line on what it does and who it's for.",
       status: "Idea",
-      about: "[TODO] A few sentences on the problem, who it's for, and where things stand.",
+      about: "[TODO] The problem you're solving and who it's for. Say what, never how.",
       url: "",
       waitlistUrl: "",                 // [TODO]
       tags: [],
@@ -67,7 +72,7 @@ window.SITE = {
       name: "[TODO] Business four",
       pitch: "[TODO] One line on what it does and who it's for.",
       status: "Idea",
-      about: "[TODO] A few sentences on the problem, who it's for, and where things stand.",
+      about: "[TODO] The problem you're solving and who it's for. Say what, never how.",
       url: "",
       waitlistUrl: "",                 // [TODO]
       tags: [],
@@ -77,14 +82,14 @@ window.SITE = {
       name: "[TODO] Business five",
       pitch: "[TODO] One line on what it does and who it's for.",
       status: "Idea",
-      about: "[TODO] A few sentences on the problem, who it's for, and where things stand.",
+      about: "[TODO] The problem you're solving and who it's for. Say what, never how.",
       url: "",
       waitlistUrl: "",                 // [TODO]
       tags: [],
     },
   ],
 
-  // Open-source templates. These always show. Any other public repo of yours
+  // Open source: templates and smaller projects you choose to share. These always show. Any other public repo of yours
   // with the GitHub topic "template" is added automatically, and descriptions
   // and stars are pulled live from GitHub.
   templates: [
