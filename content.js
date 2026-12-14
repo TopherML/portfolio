@@ -14,6 +14,9 @@ window.SITE = {
     "so you can start your own with the same foundation.",
   email: "",                           // [TODO] e.g. hello@yourdomain.com (leave empty to hide)
   newsletterUrl: "",                   // [TODO] optional signup link (Beehiiv, Kit, Mailchimp...)
+  // Visitor stats: free GoatCounter account at https://www.goatcounter.com/signup
+  // Put the site code you chose here, e.g. "chrisportfolio" for chrisportfolio.goatcounter.com
+  goatcounterCode: "",                 // [TODO]
   links: [
     { label: "GitHub", url: "https://github.com/TopherML" },
     // { label: "LinkedIn", url: "https://linkedin.com/in/..." },

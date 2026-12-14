@@ -74,6 +74,15 @@
     })
     .catch(() => {});
 
+  // Visitor stats (GoatCounter): only loads once a site code is set in content.js
+  if (S.goatcounterCode && /^[a-z0-9-]+$/i.test(S.goatcounterCode)) {
+    const gc = document.createElement("script");
+    gc.async = true;
+    gc.src = "https://gc.zgo.at/count.js";
+    gc.dataset.goatcounter = `https://${S.goatcounterCode}.goatcounter.com/count`;
+    document.body.appendChild(gc);
+  }
+
   // Contact
   const contact = [];
   if (S.email) contact.push(`<a class="btn primary" href="mailto:${esc(S.email)}">Email me</a>`);
