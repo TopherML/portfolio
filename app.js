@@ -40,12 +40,15 @@
           t.language ? `<span>${esc(t.language)}</span>` : "",
           typeof t.stars === "number" ? `<span>★ ${t.stars}</span>` : "",
         ].join("");
+        const link = t.comingSoon
+          ? `<span class="card-link muted">Coming soon</span>`
+          : `<a class="card-link" href="${esc(url)}" target="_blank" rel="noopener">View on GitHub →</a>`;
         return `<article class="card template">
           <div class="card-top"><span class="repo">${esc(user)}/${esc(t.repo)}</span></div>
           <h3>${esc(t.title || t.repo)}</h3>
           <p>${esc(t.description || "")}</p>
           <div class="meta">${meta}</div>
-          <a class="card-link" href="${esc(url)}" target="_blank" rel="noopener">View on GitHub →</a>
+          ${link}
         </article>`;
       })
       .join("");
@@ -62,6 +65,7 @@
         const t = byRepo.get(key) || { repo: r.name, title: r.name.replace(/[-_]/g, " ") };
         t.description = t.description || r.description;
         t.html_url = r.html_url;
+        t.comingSoon = false;
         t.language = r.language;
         t.stars = r.stargazers_count;
         byRepo.set(key, t);

@@ -71,7 +71,8 @@ window.SITE = {
         "one model gateway, evals, logging and CI.",
     },
     {
-      repo: "business-kit",            // [TODO] remove if you don't publish this one
+      repo: "business-kit",
+      comingSoon: true,                // not on GitHub yet: set to false once the repo is public
       title: "Business Operating Kit",
       description:
         "Reusable Claude skills for every business: website, marketing, security, payments " +
