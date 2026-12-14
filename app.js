@@ -6,7 +6,6 @@
 
   document.title = `${S.name} · Portfolio`;
   $("brand").textContent = S.name;
-  $("footer-name").textContent = `© ${new Date().getFullYear()} ${S.name}`;
   $("headline").textContent = S.headline;
   $("intro").textContent = S.intro;
 
@@ -14,9 +13,10 @@
   $("business-grid").innerHTML = S.businesses
     .map((b) => {
       const status = (b.status || "Idea").toLowerCase();
-      const link = b.url
-        ? `<a class="card-link" href="${esc(b.url)}" target="_blank" rel="noopener">Visit site →</a>`
-        : `<span class="card-link muted">Site coming soon</span>`;
+      const link =
+        `<div class="card-links"><a class="card-link" href="${esc(b.slug)}/">Follow progress →</a>` +
+        (b.url ? `<a class="card-link" href="${esc(b.url)}" target="_blank" rel="noopener">Visit site ↗</a>` : "") +
+        `</div>`;
       const tags = (b.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join("");
       return `<article class="card">
         <div class="card-top"><span class="status ${esc(status)}">${esc(b.status)}</span></div>
@@ -73,27 +73,6 @@
       renderTemplates();
     })
     .catch(() => {});
-
-  // Visitor stats (GoatCounter): only loads once a site code is set in content.js
-  if (S.goatcounterCode && /^[a-z0-9-]+$/i.test(S.goatcounterCode)) {
-    const gc = document.createElement("script");
-    gc.async = true;
-    gc.src = "https://gc.zgo.at/count.js";
-    gc.dataset.goatcounter = `https://${S.goatcounterCode}.goatcounter.com/count`;
-    document.body.appendChild(gc);
-
-    // Public total-visits counter in the footer (needs "Allow adding visitor
-    // counts on your website" ticked in GoatCounter settings).
-    fetch(`https://${S.goatcounterCode}.goatcounter.com/counter/TOTAL.json`)
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => {
-        if (!d || d.count == null) return;
-        const el = $("visits");
-        el.textContent = ` · ${d.count} visits`;
-        el.hidden = false;
-      })
-      .catch(() => {});
-  }
 
   // Contact
   const contact = [];

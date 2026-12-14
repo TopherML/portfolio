@@ -82,3 +82,27 @@ section { padding-bottom: 72px; }
   .nav nav a { margin-left: 14px; }
   .hero { padding-top: 40px; padding-bottom: 48px; }
 }
+
+/* Business cards: two links */
+.card-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 4px; }
+
+/* Business progress pages */
+.hero.small { padding-top: 48px; padding-bottom: 40px; }
+.hero .eyebrow .status { text-transform: none; letter-spacing: 0; }
+.about { color: var(--text); max-width: 62ch; margin: 0 0 26px; }
+.muted { color: var(--muted); }
+.log #entries { max-width: 760px; }
+.entry { border-left: 2px solid var(--border); padding: 0 0 36px 22px; position: relative; }
+.entry::before {
+  content: ""; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px;
+  border-radius: 50%; background: var(--accent);
+}
+.entry time { color: var(--muted); font-size: .85rem; font-weight: 600; }
+.entry h3 { margin: 4px 0 10px; font-size: 1.25rem; }
+.entry-body p, .entry-body ul { margin: 0 0 12px; }
+.entry-body ul { padding-left: 20px; }
+.entry-body h4 { margin: 16px 0 8px; }
+.entry-body img { max-width: 100%; border-radius: 10px; border: 1px solid var(--border); display: block; }
+.entry-body figure { margin: 16px 0; }
+.entry-body figcaption { color: var(--muted); font-size: .85rem; margin-top: 6px; }
+.entry-body code { background: var(--surface); border: 1px solid var(--border); padding: 1px 5px; border-radius: 5px; font-size: .9em; }

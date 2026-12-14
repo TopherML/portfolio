@@ -1,7 +1,7 @@
 // ============================================================
 //  EDIT THIS FILE to change what the site says.
 //  Everything marked [TODO] is a placeholder waiting for real details.
-//  Adding a sixth business = copy one { ... } block in `businesses`.
+//  Progress updates for each business live in <slug>/updates.md (one file each).
 // ============================================================
 
 window.SITE = {
@@ -23,41 +23,63 @@ window.SITE = {
     // { label: "X", url: "https://x.com/..." },
   ],
 
-  // status: "Idea" | "Building" | "Launched"
+  // Each business gets its own progress page at yourdomain.com/<slug>/
+  //   slug:        the folder name of its page (lowercase, dashes). Keep it once shared.
+  //   status:      "Idea" | "Building" | "Launched"
+  //   about:       a short paragraph shown at the top of its progress page
+  //   url:         its own website, if it ever gets one (leave "" until then)
+  //   waitlistUrl: link to a signup form (Tally, Google Forms...). "" hides the button.
+  // To add a sixth business: copy a block below, then copy the business-five folder
+  // to a folder named after the new slug and empty its updates.md.
   businesses: [
     {
+      slug: "hydroponics",
       name: "[TODO] Hydroponics",
       pitch: "Hydroponic growing systems that make fresh food easy to grow anywhere.",
       status: "Building",
+      about: "[TODO] A few sentences on the problem, who it's for, and where things stand.",
       url: "",
+      waitlistUrl: "",                 // [TODO]
       tags: ["Hardware", "AgTech"],
     },
     {
+      slug: "business-two",
       name: "[TODO] Business two",
       pitch: "[TODO] One line on what it does and who it's for.",
       status: "Idea",
+      about: "[TODO] A few sentences on the problem, who it's for, and where things stand.",
       url: "",
+      waitlistUrl: "",                 // [TODO]
       tags: [],
     },
     {
+      slug: "business-three",
       name: "[TODO] Business three",
       pitch: "[TODO] One line on what it does and who it's for.",
       status: "Idea",
+      about: "[TODO] A few sentences on the problem, who it's for, and where things stand.",
       url: "",
+      waitlistUrl: "",                 // [TODO]
       tags: [],
     },
     {
+      slug: "business-four",
       name: "[TODO] Business four",
       pitch: "[TODO] One line on what it does and who it's for.",
       status: "Idea",
+      about: "[TODO] A few sentences on the problem, who it's for, and where things stand.",
       url: "",
+      waitlistUrl: "",                 // [TODO]
       tags: [],
     },
     {
+      slug: "business-five",
       name: "[TODO] Business five",
       pitch: "[TODO] One line on what it does and who it's for.",
       status: "Idea",
+      about: "[TODO] A few sentences on the problem, who it's for, and where things stand.",
       url: "",
+      waitlistUrl: "",                 // [TODO]
       tags: [],
     },
   ],
