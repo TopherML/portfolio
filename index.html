@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Businesses I'm building and the open-source templates behind them.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#top" id="brand"></a>
+    <nav>
+      <a href="#businesses">Businesses</a>
+      <a href="#templates">Templates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero">
+      <p class="eyebrow">Founder · Builder · Open source</p>
+      <h1 id="headline"></h1>
+      <p class="lead" id="intro"></p>
+      <div class="cta">
+        <a class="btn primary" href="#businesses">See the businesses</a>
+        <a class="btn" href="#templates">Use the templates</a>
+      </div>
+    </section>
+
+    <section class="wrap" id="businesses">
+      <div class="section-head">
+        <h2>Businesses</h2>
+        <p>What I'm building right now, and how far along each one is.</p>
+      </div>
+      <div class="grid" id="business-grid"></div>
+    </section>
+
+    <section class="wrap" id="templates">
+      <div class="section-head">
+        <h2>Open-source templates</h2>
+        <p>The foundations every business above is built on. Free to fork.</p>
+      </div>
+      <div class="grid" id="template-grid"></div>
+    </section>
+
+    <section class="wrap contact" id="contact">
+      <h2>Get in touch</h2>
+      <p>Building something similar, or want to collaborate? I'd like to hear about it.</p>
+      <div class="cta" id="contact-links"></div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span id="footer-name"></span> · Built with Claude Code, hosted on GitHub Pages ·
+    <a href="https://github.com/TopherML/portfolio">Source</a>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
