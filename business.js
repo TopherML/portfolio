@@ -20,6 +20,7 @@
   const status = (b.status || "Idea").toLowerCase();
   $("b-status").textContent = b.status || "Idea";
   $("b-status").className = `status ${status}`;
+  $("b-panel").classList.add(`theme-${b.color || "gray"}`);
   $("b-name").textContent = b.name;
   $("b-pitch").textContent = b.pitch;
   $("b-about").textContent = b.about || "";

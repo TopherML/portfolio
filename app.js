@@ -18,7 +18,7 @@
         (b.url ? `<a class="card-link" href="${esc(b.url)}" target="_blank" rel="noopener">Visit site ↗</a>` : "") +
         `</div>`;
       const tags = (b.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join("");
-      return `<article class="card">
+      return `<article class="card biz theme-${esc(b.color || "gray")}">
         <div class="card-top"><span class="status ${esc(status)}">${esc(b.status)}</span></div>
         <h3>${esc(b.name)}</h3>
         <p>${esc(b.pitch)}</p>

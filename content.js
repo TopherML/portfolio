@@ -9,7 +9,7 @@ window.SITE = {
   githubUser: "TopherML",
   headline: "I build AI-driven businesses, and share the templates I use to build them.",
   intro:
-    "[TODO: two sentences about you and your mission.] I'm building five businesses at once " +
+    "[TODO: two sentences about you and your mission.] I'm building six businesses at once " +
     "on the same reusable playbook, and I share that playbook as open-source templates " +
     "so you can start your own on the same foundation.",
   email: "",                           // [TODO] e.g. hello@yourdomain.com (leave empty to hide)
@@ -34,12 +34,14 @@ window.SITE = {
   //   about:       the problem and the vision in plain words (no "how")
   //   url:         its own website, if it ever gets one (leave "" until then)
   //   waitlistUrl: link to a signup form (Tally, Google Forms...). "" hides the button.
-  // To add a sixth business: copy a block below, then copy the business-five folder
-  // to a folder named after the new slug and empty its updates.md.
+  //   color:       green | blue | red | purple | gray | black | undercover (black + rainbow lattice)
+  // To add a business: copy a block below, then copy the "other" folder to a folder
+  // named after the new slug and empty its updates.md.
   businesses: [
     {
-      slug: "hydroponics",
-      name: "[TODO] Hydroponics",
+      slug: "hydro",
+      name: "Hydro",
+      color: "green",
       pitch: "Hydroponic growing systems that make fresh food easy to grow anywhere.",
       status: "Building",
       about: "[TODO] The problem you're solving and who it's for. Say what, never how.",
@@ -48,8 +50,9 @@ window.SITE = {
       tags: ["Hardware", "AgTech"],
     },
     {
-      slug: "business-two",
-      name: "[TODO] Business two",
+      slug: "tracker",
+      name: "Tracker",
+      color: "blue",
       pitch: "[TODO] One line on what it does and who it's for.",
       status: "Idea",
       about: "[TODO] The problem you're solving and who it's for. Say what, never how.",
@@ -58,8 +61,9 @@ window.SITE = {
       tags: [],
     },
     {
-      slug: "business-three",
-      name: "[TODO] Business three",
+      slug: "passport",
+      name: "Passport",
+      color: "red",
       pitch: "[TODO] One line on what it does and who it's for.",
       status: "Idea",
       about: "[TODO] The problem you're solving and who it's for. Say what, never how.",
@@ -68,8 +72,9 @@ window.SITE = {
       tags: [],
     },
     {
-      slug: "business-four",
-      name: "[TODO] Business four",
+      slug: "undercover",
+      name: "Undercover",
+      color: "undercover",
       pitch: "[TODO] One line on what it does and who it's for.",
       status: "Idea",
       about: "[TODO] The problem you're solving and who it's for. Say what, never how.",
@@ -78,9 +83,21 @@ window.SITE = {
       tags: [],
     },
     {
-      slug: "business-five",
-      name: "[TODO] Business five",
+      slug: "qt",
+      name: "QT",
+      color: "purple",
       pitch: "[TODO] One line on what it does and who it's for.",
+      status: "Idea",
+      about: "[TODO] The problem you're solving and who it's for. Say what, never how.",
+      url: "",
+      waitlistUrl: "",                 // [TODO]
+      tags: [],
+    },
+    {
+      slug: "other",
+      name: "Other",
+      color: "gray",
+      pitch: "Smaller ventures and experiments that don't have a home of their own yet.",
       status: "Idea",
       about: "[TODO] The problem you're solving and who it's for. Say what, never how.",
       url: "",

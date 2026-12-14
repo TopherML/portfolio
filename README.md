@@ -18,10 +18,10 @@ the problem, the vision, the stage and a waitlist. Designs, CAD, specs, methods 
 anything patentable stay out of this repo until the prototype and patent filings are done.
 Keep that work in a separate **private** repo or folder.
 
-Every business has a page at `yourdomain.com/<slug>/`, e.g. **projectsbycml.com/hydroponics/**.
+Every business has a page at `yourdomain.com/<slug>/`, e.g. **projectsbycml.com/hydro/**.
 
 ```
-hydroponics/
+hydro/
   index.html    the page itself (same for every business, don't edit)
   updates.md    milestones: the only file you edit
 ```
@@ -37,7 +37,7 @@ One or two sentences on what was reached and what's next. Never how it works.
 **Waitlist button:** create a free signup form (Tally or Google Forms) asking for name and
 email, then paste its share link into that business's `waitlistUrl` in `content.js`.
 
-**New business:** add a block to `businesses` in `content.js`, copy the `business-five`
+**New business:** add a block to `businesses` in `content.js`, copy the `other`
 folder to a folder named after the new slug, and clear its `updates.md`.
 
 ## Open source section
